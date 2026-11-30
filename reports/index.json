@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-11-02T01:15:03.308971",
+  "last_updated": "2026-11-30T01:04:58.011447",
   "reports": [
+    {
+      "type": "weekly",
+      "date": "2026-11-30",
+      "file": "weekly/2026-11-30.json",
+      "article_count": 0
+    },
     {
       "type": "weekly",
       "date": "2026-11-02",
