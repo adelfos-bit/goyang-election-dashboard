@@ -917,7 +917,7 @@
   },
   "collection_status": {
     "news_last_success": "2026-03-12T10:06:13.985622",
-    "social_last_success": "2026-12-05T01:31:16.384198",
+    "social_last_success": "2026-12-05T10:10:35.268909",
     "news_articles_collected": 0,
     "errors": [],
     "social_sources": {
@@ -928,7 +928,7 @@
       "twitter": "scrape",
       "blog": "rss"
     },
-    "news_last_run": "2026-12-05T01:31:10.855957",
+    "news_last_run": "2026-12-05T10:10:28.549910",
     "news_status": "no_articles"
   },
   "social_media": {
@@ -944,9 +944,9 @@
       },
       "facebook": {
         "status": "활성",
-        "followers": 6325,
+        "followers": 6327,
         "likes": 0,
-        "talking_about": 45,
+        "talking_about": 38,
         "recent_posts": [],
         "score": 43,
         "source": "scrape"
@@ -1074,7 +1074,7 @@
       "neutral": 30,
       "negative": 15
     },
-    "collected_at": "2026-12-05T01:31:16.383785"
+    "collected_at": "2026-12-05T10:10:35.268577"
   },
   "sentiment_trend": {
     "2026-03-03": {
